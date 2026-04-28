@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details</title>
+  <link rel="stylesheet" href="book-details.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <div class="wrapper">
+  <div class="bottom_nav">
+    <ul>
+      <li><a href="miniproject.html">Home</a></li>
+      <li><a href="#">Profile</a></li>
+      <!-- <li><a href="#">Categories</a></li> -->
+      <!-- <li><a href="#">Top reads</a></li> -->
+      <li><a href="#">Reviews</a></li>
+    </ul>
+</div><hr>
+  </div>
+
+
+  <div class="container">
+    <div class="book-header">
+      <h1 id="book-title">Loading...</h1>
+      <h3 id="book-author"></h3>
+    </div><div class="book-meta">
+  <p id="book-description"></p>
+</div>
+
+<div class="book-reader">
+  <h2>Read the Book</h2>
+  <iframe id="reader-iframe" width="100%" height="500px" frameborder="0"></iframe>
+  <button onclick="speakText()">Read Aloud</button>
+</div> <br> <br>
+
+<div class="reviews-section">
+  <h2>User Reviews & Ratings</h2>
+  <form id="review-form">
+    <input type="text" id="username" placeholder="Your Name" required>
+    <textarea id="review-text" placeholder="Write your review here..." required></textarea>
+    <select id="rating">
+      <option value="1">1 Star</option>
+      <option value="2">2 Stars</option>
+      <option value="3">3 Stars</option>
+      <option value="4">4 Stars</option>
+      <option value="5">5 Stars</option>
+    </select>
+    <button type="submit">Submit Review</button>
+  </form>
+
+  <div id="reviews-list"></div>
+</div>
+
+  </div>  <script src="book-details.js"></script></body>
+</html>
